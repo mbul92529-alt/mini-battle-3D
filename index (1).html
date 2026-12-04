@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Mini Battle Arena 3D</title><meta name="description" content="Mini Battle Arena 3D - game arena arcade ringan.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="app">
+<header><h1>◆ MINI BATTLE ARENA 3D</h1><div class="hud"><span>HP <b id="hp">100</b></span><span>SKOR <b id="score">0</b></span><span>BOT <b id="bots">5</b></span></div></header>
+<div id="stage"><canvas id="game"></canvas>
+<div class="overlay" id="start"><section><h2>MINI BATTLE ARENA 3D</h2><p>Arena 3D bergaya low-poly. Hindari drone penjaga dan tembak bola energi untuk menyelesaikan tantangan.</p><p><b>PC:</b> WASD / panah untuk bergerak, mouse untuk arah, klik untuk menembak.<br><b>HP:</b> gunakan joystick virtual dan tombol ENERGI.</p><button id="startBtn">MULAI</button></section></div>
+<div class="overlay" id="finish" hidden><section><h2 id="finishTitle">SELESAI</h2><p id="finishText"></p><button id="restartBtn">MAIN LAGI</button></section></div>
+<div id="crosshair">＋</div></div>
+<div id="mobileControls"><div id="stick"><div id="nub"></div></div><button id="shoot">ENERGI</button></div>
+<footer>Prototipe 3D • Browser • Kontrol PC & layar sentuh</footer></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script><script src="script.js"></script></body></html>
